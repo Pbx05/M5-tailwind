@@ -1,5 +1,8 @@
 import NavBar from "./components/NavBar"
 import PaginaPrincipal from "./components/PaginaPrincipal"
+import Modelos from './components/Modelos'
+import Tecnica from './components/Tecnica'
+import Footer from './components/Footer'
 
 export default function App() {
   return(
@@ -7,7 +10,10 @@ export default function App() {
       <NavBar />
       <main>
         <PaginaPrincipal />
+        <Modelos />
+        <Tecnica />
       </main>
+      <Footer />
     </div>
   )
 }
