@@ -1,1 +1,31 @@
 @import "tailwindcss";
+
+/* Activa el modo oscuro cuando el html tenga la clase 'dark' */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme{
+  --color-m-azul: #0066b1;
+  --color-m-celeste: #38bdf8;
+  --color-m-rojo: #c8102e;
+  --color-asfalto: #0c0e12;
+  --color-carbono: #161920;
+
+  --font-display: "Barlow", system-ui, sans-serif;
+
+  /* Creo un token de espaciado propio */
+  --spacing-seccion: 5rem;
+
+  /* Animacion */
+  --animate-entrada: entrada 0.6s ease-out both;
+
+  @keyframes entrada {
+    from {
+      opacity: 0;
+      transform: translateY(1rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
